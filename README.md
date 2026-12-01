@@ -188,6 +188,7 @@ The repository will cover topics such as:
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1726-tuple-with-same-product](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1726-tuple-with-same-product/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
@@ -544,6 +545,7 @@ The repository will cover topics such as:
 | [1590-make-sum-divisible-by-p](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1726-tuple-with-same-product](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1726-tuple-with-same-product/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1893-check-if-all-the-integers-in-a-range-are-covered/) | Easy |
@@ -621,6 +623,7 @@ The repository will cover topics such as:
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1497-check-if-array-pairs-are-divisible-by-k/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1726-tuple-with-same-product](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1726-tuple-with-same-product/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
