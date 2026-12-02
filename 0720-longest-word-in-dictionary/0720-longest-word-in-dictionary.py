@@ -1,13 +1,20 @@
 class Solution:
     def longestWord(self, words: list[str]) -> str:
-        ans = ''
-        word_set = set(words)
 
+        n=len(words)
+        words.sort()
+        st=set()
+
+        ans=""
         for word in words:
-            all_prefix = [word[:i] for i in range(1, len(word) + 1)]
-
-            if all(prefix in word_set for prefix in all_prefix):
-                if len(word) > len(ans) or (len(word) == len(ans) and word < ans):
-                    ans = word
-
+            if len(word)==1 or word[:-1] in st:
+                st.add(word)
+                if len(word)>len(ans):
+                    ans=word
         return ans
+            
+
+
+
+
+        
