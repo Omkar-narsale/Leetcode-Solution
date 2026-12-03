@@ -110,6 +110,7 @@ The repository will cover topics such as:
 | [0575-distribute-candies](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0575-distribute-candies/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
+| [0611-valid-triangle-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0611-valid-triangle-number/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -388,6 +389,7 @@ The repository will cover topics such as:
 | [0475-heaters](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0475-heaters/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0541-reverse-string-ii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0567-permutation-in-string/) | Medium |
+| [0611-valid-triangle-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0611-valid-triangle-number/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0821-shortest-distance-to-a-character](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0832-flipping-an-image](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0832-flipping-an-image/) | Easy |
@@ -435,6 +437,7 @@ The repository will cover topics such as:
 | [0539-minimum-time-difference](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0539-minimum-time-difference/) | Medium |
 | [0561-array-partition](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0561-array-partition/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0594-longest-harmonious-subsequence/) | Easy |
+| [0611-valid-triangle-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0611-valid-triangle-number/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0645-set-mismatch](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0692-top-k-frequent-words/) | Medium |
@@ -759,6 +762,7 @@ The repository will cover topics such as:
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0475-heaters](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0475-heaters/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+| [0611-valid-triangle-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0611-valid-triangle-number/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0704-binary-search](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
@@ -876,6 +880,7 @@ The repository will cover topics such as:
 | [0179-largest-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0179-largest-number/) | Medium |
 | [0455-assign-cookies](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0561-array-partition/) | Easy |
+| [0611-valid-triangle-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0611-valid-triangle-number/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0659-split-array-into-consecutive-subsequences/) | Medium |
 | [0910-smallest-range-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0910-smallest-range-ii/) | Medium |
