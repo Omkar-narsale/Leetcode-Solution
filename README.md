@@ -141,6 +141,7 @@ The repository will cover topics such as:
 | [0912-sort-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0912-sort-an-array/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0923-3sum-with-multiplicity](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0923-3sum-with-multiplicity/) | Medium |
+| [0932-beautiful-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0932-beautiful-array/) | Medium |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0945-minimum-increment-to-make-array-unique/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [0954-array-of-doubled-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0954-array-of-doubled-pairs/) | Medium |
@@ -321,6 +322,7 @@ The repository will cover topics such as:
 | [0869-reordered-power-of-2](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0908-smallest-range-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0908-smallest-range-i/) | Easy |
 | [0910-smallest-range-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0910-smallest-range-ii/) | Medium |
+| [0932-beautiful-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0932-beautiful-array/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1037-valid-boomerang](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1037-valid-boomerang/) | Easy |
@@ -622,6 +624,7 @@ The repository will cover topics such as:
 | [0215-kth-largest-element-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0912-sort-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0912-sort-an-array/) | Medium |
+| [0932-beautiful-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0932-beautiful-array/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Counting
