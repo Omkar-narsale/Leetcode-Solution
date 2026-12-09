@@ -235,6 +235,7 @@ The repository will cover topics such as:
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2364-count-number-of-bad-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2418-sort-the-people/) | Easy |
@@ -600,6 +601,7 @@ The repository will cover topics such as:
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2364-count-number-of-bad-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2418-sort-the-people/) | Easy |
@@ -681,6 +683,7 @@ The repository will cover topics such as:
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2190-most-frequent-number-following-key-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2364-count-number-of-bad-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
