@@ -609,6 +609,7 @@ The repository will cover topics such as:
 | [2215-find-the-difference-of-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2364-count-number-of-bad-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2364-count-number-of-bad-pairs/) | Medium |
@@ -695,6 +696,7 @@ The repository will cover topics such as:
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2364-count-number-of-bad-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2404-most-frequent-even-element/) | Easy |
@@ -782,6 +784,7 @@ The repository will cover topics such as:
 | [2185-counting-words-with-a-given-prefix](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2409-count-days-spent-together/) | Easy |
 | [2418-sort-the-people](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2418-sort-the-people/) | Easy |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2586-count-the-number-of-vowel-strings-in-range/) | Easy |
