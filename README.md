@@ -284,6 +284,7 @@ The repository will cover topics such as:
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
@@ -358,6 +359,7 @@ The repository will cover topics such as:
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
 ## Bit Manipulation
@@ -514,6 +516,7 @@ The repository will cover topics such as:
 | [2733-neither-minimum-nor-maximum](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3731-find-missing-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3974-maximum-total-sum-of-k-selected-elements/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
@@ -952,6 +955,7 @@ The repository will cover topics such as:
 | [1833-maximum-ice-cream-bars](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3974-maximum-total-sum-of-k-selected-elements/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 ## Quicksort
