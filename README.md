@@ -775,6 +775,7 @@ The repository will cover topics such as:
 | [1768-merge-strings-alternately](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1816-truncate-sentence](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1816-truncate-sentence/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
