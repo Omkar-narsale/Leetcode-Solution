@@ -235,6 +235,7 @@ The repository will cover topics such as:
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2190-most-frequent-number-following-key-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -614,6 +615,7 @@ The repository will cover topics such as:
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2190-most-frequent-number-following-key-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
@@ -705,6 +707,7 @@ The repository will cover topics such as:
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2190-most-frequent-number-following-key-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
@@ -978,6 +981,7 @@ The repository will cover topics such as:
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1481-least-number-of-unique-integers-after-k-removals/) | Medium |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1833-maximum-ice-cream-bars/) | Medium |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
