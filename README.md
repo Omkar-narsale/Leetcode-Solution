@@ -259,6 +259,7 @@ The repository will cover topics such as:
 | [2733-neither-minimum-nor-maximum](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [2942-find-words-containing-character](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2942-find-words-containing-character/) | Easy |
 | [2951-find-the-peaks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2951-find-the-peaks/) | Easy |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
@@ -627,6 +628,7 @@ The repository will cover topics such as:
 | [2540-minimum-common-value](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2540-minimum-common-value/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 | [2670-find-the-distinct-difference-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2670-find-the-distinct-difference-array/) | Easy |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3046-split-the-array/) | Easy |
@@ -713,6 +715,7 @@ The repository will cover topics such as:
 | [2506-count-pairs-of-similar-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2506-count-pairs-of-similar-strings/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2586-count-the-number-of-vowel-strings-in-range/) | Easy |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3046-split-the-array/) | Easy |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3084-count-substrings-starting-and-ending-with-given-character/) | Medium |
@@ -977,6 +980,7 @@ The repository will cover topics such as:
 | [1833-maximum-ice-cream-bars](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3974-maximum-total-sum-of-k-selected-elements/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
