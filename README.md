@@ -416,6 +416,7 @@ The repository will cover topics such as:
 | [0392-is-subsequence](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0392-is-subsequence/) | Easy |
 | [0455-assign-cookies](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0455-assign-cookies/) | Easy |
 | [0475-heaters](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0475-heaters/) | Medium |
+| [0481-magical-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0481-magical-string/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0541-reverse-string-ii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0567-permutation-in-string/) | Medium |
 | [0611-valid-triangle-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0611-valid-triangle-number/) | Medium |
@@ -761,6 +762,7 @@ The repository will cover topics such as:
 | [0392-is-subsequence](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0392-is-subsequence/) | Easy |
 | [0412-fizz-buzz](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0412-fizz-buzz/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0481-magical-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0481-magical-string/) | Medium |
 | [0500-keyboard-row](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0500-keyboard-row/) | Easy |
 | [0539-minimum-time-difference](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0539-minimum-time-difference/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0541-reverse-string-ii/) | Easy |
