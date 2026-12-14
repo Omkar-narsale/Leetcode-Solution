@@ -273,6 +273,7 @@ The repository will cover topics such as:
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3371-identify-the-largest-outlier-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3371-identify-the-largest-outlier-in-an-array/) | Medium |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3375-minimum-operations-to-make-array-values-equal-to-k/) | Easy |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -634,6 +635,7 @@ The repository will cover topics such as:
 | [2956-find-common-elements-between-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3046-split-the-array/) | Easy |
+| [3371-identify-the-largest-outlier-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3371-identify-the-largest-outlier-in-an-array/) | Medium |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3375-minimum-operations-to-make-array-values-equal-to-k/) | Easy |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
@@ -722,6 +724,7 @@ The repository will cover topics such as:
 | [3005-count-elements-with-maximum-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3046-split-the-array/) | Easy |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3084-count-substrings-starting-and-ending-with-given-character/) | Medium |
+| [3371-identify-the-largest-outlier-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3371-identify-the-largest-outlier-in-an-array/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
@@ -1022,6 +1025,7 @@ The repository will cover topics such as:
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2951-find-the-peaks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2951-find-the-peaks/) | Easy |
+| [3371-identify-the-largest-outlier-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3371-identify-the-largest-outlier-in-an-array/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Simulation
