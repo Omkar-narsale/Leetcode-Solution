@@ -636,6 +636,7 @@ The repository will cover topics such as:
 | [2956-find-common-elements-between-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3046-split-the-array/) | Easy |
+| [3223-minimum-length-of-string-after-operations](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3371-identify-the-largest-outlier-in-an-array/) | Medium |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3375-minimum-operations-to-make-array-values-equal-to-k/) | Easy |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
@@ -725,6 +726,7 @@ The repository will cover topics such as:
 | [3005-count-elements-with-maximum-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3046-split-the-array/) | Easy |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3084-count-substrings-starting-and-ending-with-given-character/) | Medium |
+| [3223-minimum-length-of-string-after-operations](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3371-identify-the-largest-outlier-in-an-array/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
@@ -817,6 +819,7 @@ The repository will cover topics such as:
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2942-find-words-containing-character](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2942-find-words-containing-character/) | Easy |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3084-count-substrings-starting-and-ending-with-given-character/) | Medium |
+| [3223-minimum-length-of-string-after-operations](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
