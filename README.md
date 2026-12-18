@@ -164,6 +164,7 @@ The repository will cover topics such as:
 | [1200-minimum-absolute-difference](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
+| [1262-greatest-sum-divisible-by-three](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1262-greatest-sum-divisible-by-three/) | Medium |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1287-element-appearing-more-than-25-in-sorted-array/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
@@ -495,6 +496,7 @@ The repository will cover topics such as:
 | [1090-largest-values-from-labels](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1090-largest-values-from-labels/) | Medium |
 | [1122-relative-sort-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1122-relative-sort-array/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1262-greatest-sum-divisible-by-three](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1262-greatest-sum-divisible-by-three/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
@@ -916,6 +918,7 @@ The repository will cover topics such as:
 | [0392-is-subsequence](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0392-is-subsequence/) | Easy |
 | [0509-fibonacci-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0509-fibonacci-number/) | Easy |
 | [0792-number-of-matching-subsequences](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0792-number-of-matching-subsequences/) | Medium |
+| [1262-greatest-sum-divisible-by-three](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1262-greatest-sum-divisible-by-three/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -991,6 +994,7 @@ The repository will cover topics such as:
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1090-largest-values-from-labels](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1090-largest-values-from-labels/) | Medium |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
+| [1262-greatest-sum-divisible-by-three](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1262-greatest-sum-divisible-by-three/) | Medium |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1403-minimum-subsequence-in-non-increasing-order/) | Easy |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1481-least-number-of-unique-integers-after-k-removals/) | Medium |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/) | Medium |
