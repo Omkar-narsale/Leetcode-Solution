@@ -286,6 +286,7 @@ The repository will cover topics such as:
 | [3452-sum-of-good-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3452-sum-of-good-numbers/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+| [3527-find-the-most-common-response](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3527-find-the-most-common-response/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3668-restore-finishing-order](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3668-restore-finishing-order/) | Easy |
@@ -654,6 +655,7 @@ The repository will cover topics such as:
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3527-find-the-most-common-response](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3527-find-the-most-common-response/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3668-restore-finishing-order](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3668-restore-finishing-order/) | Easy |
@@ -743,6 +745,7 @@ The repository will cover topics such as:
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 | [3371-identify-the-largest-outlier-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3371-identify-the-largest-outlier-in-an-array/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
+| [3527-find-the-most-common-response](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3527-find-the-most-common-response/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
@@ -838,6 +841,7 @@ The repository will cover topics such as:
 | [3223-minimum-length-of-string-after-operations](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
+| [3527-find-the-most-common-response](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3527-find-the-most-common-response/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Trie
