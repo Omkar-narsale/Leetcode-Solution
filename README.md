@@ -134,6 +134,7 @@ The repository will cover topics such as:
 | [0832-flipping-an-image](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0832-flipping-an-image/) | Easy |
 | [0833-find-and-replace-in-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0867-transpose-matrix](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0867-transpose-matrix/) | Easy |
+| [0870-advantage-shuffle](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0870-advantage-shuffle/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0881-boats-to-save-people/) | Medium |
 | [0896-monotonic-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0896-monotonic-array/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -429,6 +430,7 @@ The repository will cover topics such as:
 | [0696-count-binary-substrings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0696-count-binary-substrings/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0832-flipping-an-image](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0832-flipping-an-image/) | Easy |
+| [0870-advantage-shuffle](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0870-advantage-shuffle/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0922-sort-array-by-parity-ii/) | Easy |
@@ -485,6 +487,7 @@ The repository will cover topics such as:
 | [0792-number-of-matching-subsequences](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0833-find-and-replace-in-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0869-reordered-power-of-2](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0869-reordered-power-of-2/) | Medium |
+| [0870-advantage-shuffle](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0870-advantage-shuffle/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0910-smallest-range-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0910-smallest-range-ii/) | Medium |
@@ -993,6 +996,7 @@ The repository will cover topics such as:
 | [0611-valid-triangle-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0611-valid-triangle-number/) | Medium |
 | [0624-maximum-distance-in-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0659-split-array-into-consecutive-subsequences/) | Medium |
+| [0870-advantage-shuffle](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0870-advantage-shuffle/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0881-boats-to-save-people/) | Medium |
 | [0910-smallest-range-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0910-smallest-range-ii/) | Medium |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0945-minimum-increment-to-make-array-unique/) | Medium |
