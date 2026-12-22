@@ -242,6 +242,7 @@ The repository will cover topics such as:
 | [2215-find-the-difference-of-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
@@ -399,6 +400,7 @@ The repository will cover topics such as:
 | [1486-xor-operation-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2506-count-pairs-of-similar-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2506-count-pairs-of-similar-strings/) | Easy |
 | [3674-minimum-operations-to-equalize-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3674-minimum-operations-to-equalize-array/) | Easy |
 ## Two Pointers
@@ -633,6 +635,7 @@ The repository will cover topics such as:
 | [2215-find-the-difference-of-two-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -730,6 +733,7 @@ The repository will cover topics such as:
 | [2206-divide-array-into-equal-pairs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
