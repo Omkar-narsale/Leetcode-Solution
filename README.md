@@ -326,6 +326,7 @@ The repository will cover topics such as:
 | [0202-happy-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0258-add-digits/) | Easy |
+| [0263-ugly-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0268-missing-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0326-power-of-three/) | Easy |
