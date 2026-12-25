@@ -339,6 +339,7 @@ The repository will cover topics such as:
 | [0539-minimum-time-difference](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0539-minimum-time-difference/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0836-rectangle-overlap/) | Easy |
 | [0869-reordered-power-of-2](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0869-reordered-power-of-2/) | Medium |
@@ -395,6 +396,7 @@ The repository will cover topics such as:
 | [0371-sum-of-two-integers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0389-find-the-difference](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0389-find-the-difference/) | Easy |
 | [0645-set-mismatch](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0832-flipping-an-image](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0832-flipping-an-image/) | Easy |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1018-binary-prefix-divisible-by-5/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
@@ -1179,6 +1181,7 @@ The repository will cover topics such as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0565-array-nesting](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0565-array-nesting/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1217,4 +1220,8 @@ The repository will cover topics such as:
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
