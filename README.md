@@ -304,6 +304,7 @@ The repository will cover topics such as:
 | [3842-toggle-light-bulbs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3843-first-element-with-unique-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3866-first-unique-even-element](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3866-first-unique-even-element/) | Easy |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3868-minimum-cost-to-equalize-arrays-using-swaps/) | Medium |
 | [3912-valid-elements-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3912-valid-elements-in-an-array/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
@@ -683,6 +684,7 @@ The repository will cover topics such as:
 | [3842-toggle-light-bulbs](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3843-first-element-with-unique-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3866-first-unique-even-element](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3866-first-unique-even-element/) | Easy |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3868-minimum-cost-to-equalize-arrays-using-swaps/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -771,6 +773,7 @@ The repository will cover topics such as:
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3843-first-element-with-unique-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3866-first-unique-even-element](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3866-first-unique-even-element/) | Easy |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3868-minimum-cost-to-equalize-arrays-using-swaps/) | Medium |
 | [3913-sort-vowels-by-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3978-unique-middle-element](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3978-unique-middle-element/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
@@ -1047,6 +1050,7 @@ The repository will cover topics such as:
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3868-minimum-cost-to-equalize-arrays-using-swaps/) | Medium |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/3974-maximum-total-sum-of-k-selected-elements/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 ## Quicksort
