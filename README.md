@@ -58,6 +58,7 @@ The repository will cover topics such as:
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0036-valid-sudoku/) | Medium |
+| [0039-combination-sum](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0049-group-anagrams/) | Medium |
@@ -1167,6 +1168,7 @@ The repository will cover topics such as:
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0046-permutations/) | Medium |
 | [1079-letter-tile-possibilities](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1079-letter-tile-possibilities/) | Medium |
 ## Quickselect
