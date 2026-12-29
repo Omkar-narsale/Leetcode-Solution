@@ -336,6 +336,7 @@ The repository will cover topics such as:
 | [0342-power-of-four](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0342-power-of-four/) | Easy |
 | [0367-valid-perfect-square](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0367-valid-perfect-square/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0372-super-pow](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0372-super-pow/) | Medium |
 | [0412-fizz-buzz](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0412-fizz-buzz/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -698,6 +699,7 @@ The repository will cover topics such as:
 | [0191-number-of-1-bits](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0372-super-pow](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0372-super-pow/) | Medium |
 | [0912-sort-an-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0912-sort-an-array/) | Medium |
 | [0932-beautiful-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0932-beautiful-array/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
@@ -1243,4 +1245,12 @@ The repository will cover topics such as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Euler's Totient Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0372-super-pow](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0372-super-pow/) | Medium |
+## Euler's Theorem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0372-super-pow](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0372-super-pow/) | Medium |
 <!---LeetCode Topics End-->
