@@ -1256,4 +1256,8 @@ The repository will cover topics such as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0372-super-pow](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0372-super-pow/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
