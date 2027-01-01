@@ -340,6 +340,7 @@ The repository will cover topics such as:
 | [0371-sum-of-two-integers](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0372-super-pow](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0372-super-pow/) | Medium |
 | [0412-fizz-buzz](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0412-fizz-buzz/) | Easy |
+| [0415-add-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0415-add-strings/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0507-perfect-number](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0507-perfect-number/) | Easy |
@@ -812,6 +813,7 @@ The repository will cover topics such as:
 | [0389-find-the-difference](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0389-find-the-difference/) | Easy |
 | [0392-is-subsequence](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0392-is-subsequence/) | Easy |
 | [0412-fizz-buzz](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0412-fizz-buzz/) | Easy |
+| [0415-add-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0415-add-strings/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0481-magical-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0481-magical-string/) | Medium |
 | [0500-keyboard-row](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0500-keyboard-row/) | Easy |
@@ -1110,6 +1112,7 @@ The repository will cover topics such as:
 | [0067-add-binary](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0067-add-binary/) | Easy |
 | [0258-add-digits](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0412-fizz-buzz/) | Easy |
+| [0415-add-strings](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0415-add-strings/) | Easy |
 | [0537-complex-number-multiplication](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0832-flipping-an-image](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0867-transpose-matrix/) | Easy |
