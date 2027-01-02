@@ -865,6 +865,7 @@ The repository will cover topics such as:
 | [2185-counting-words-with-a-given-prefix](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2284-sender-with-largest-word-count](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2284-sender-with-largest-word-count/) | Medium |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2409-count-days-spent-together/) | Easy |
@@ -1060,6 +1061,7 @@ The repository will cover topics such as:
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2870-minimum-number-of-operations-to-make-array-empty/) | Medium |
@@ -1102,6 +1104,7 @@ The repository will cover topics such as:
 | ------- | ------- |
 | [0869-reordered-power-of-2](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1534-count-good-triplets](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/1534-count-good-triplets/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2951-find-the-peaks](https://github.com/Omkar-narsale/Leetcode-Solution/tree/main/2951-find-the-peaks/) | Easy |
